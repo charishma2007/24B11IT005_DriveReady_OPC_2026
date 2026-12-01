@@ -1,0 +1,6 @@
+.env
+.venv/
+agenticai/
+__pycache__/
+data/chroma/
+credentials.json
