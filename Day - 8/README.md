@@ -1,4 +1,4 @@
-# Day 8 – An AI Workforce with a Supervisor 🌸 (Bloom & Bliss Flower Shop)
+# Day 8 – An AI Workforce with a Supervisor 
 
 ## 📌 Task Overview
 This project builds a multi-agent AI workforce for **Bloom & Bliss Flower Shop** using **LangGraph**, **LangChain**, and the **Groq API**. A central **supervisor** coordinates specialized agents (**Sales & Support**, **Marketing**, and **Operations**) with human-in-the-loop owner approval (`interrupt` / `Command(resume=...)`), loop protection (`recursion_limit`), and persistent logging (`team.log`).
@@ -48,7 +48,7 @@ my-ai-workforce/
 │   ├── orders.csv  # Saved approved orders
 │   └── chroma/     # Persisted ChromaDB FAQ collection
 └── team.log        # Execution trace and supervisor decisions (keep out of Git)
-
+**
 ## 🔄 Execution Flow & State Contract
 
 ```text
