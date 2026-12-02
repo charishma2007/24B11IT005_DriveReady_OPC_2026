@@ -51,7 +51,6 @@ my-ai-workforce/
 
 ## 🔄 Execution Flow & State Contract
 
-```text
 START -> supervisor
            |-- "sales"      -> sales --------\
            |-- "marketing"  -> marketing ----+-> supervisor
