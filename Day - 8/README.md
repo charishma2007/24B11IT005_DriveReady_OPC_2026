@@ -48,7 +48,7 @@ my-ai-workforce/
 │   ├── orders.csv  # Saved approved orders
 │   └── chroma/     # Persisted ChromaDB FAQ collection
 └── team.log        # Execution trace and supervisor decisions (keep out of Git)
-**
+
 ## 🔄 Execution Flow & State Contract
 
 ```text
