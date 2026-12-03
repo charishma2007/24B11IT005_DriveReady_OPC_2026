@@ -1,0 +1,5 @@
+.env
+credentials.json
+team.log
+data/
+__pycache__/
